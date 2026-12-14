@@ -8,7 +8,7 @@
   },
   "bugs": "https://github.com/escapace/accept-language-parser/issues",
   "dependencies": {
-    "bcp-47-match": "^2.0.3",
+    "bcp-47-match": "^3.0.0",
     "bcp-47-normalize": "^2.4.0"
   },
   "devDependencies": {

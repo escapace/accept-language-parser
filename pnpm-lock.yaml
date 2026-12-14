@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       bcp-47-match:
-        specifier: ^2.0.3
-        version: 2.0.3
+        specifier: ^3.0.0
+        version: 3.0.0
       bcp-47-normalize:
         specifier: ^2.4.0
         version: 2.4.0
@@ -1424,6 +1424,9 @@ packages:
 
   bcp-47-match@2.0.3:
     resolution: {integrity: sha512-JtTezzbAibu8G0R9op9zb3vcWZd9JF6M0xOYGPn0fNCd7wOpRB1mU2mH9T8gaBGbAAyIIVgB2G7xG0GP98zMAQ==}
+
+  bcp-47-match@3.0.0:
+    resolution: {integrity: sha512-uwPxc1+D4ARZZXFRL5PDUv4QwUXVTXM58FarV9lL0I1iOmSBqWEaRyjxYHtDAb5ine+cOmX2WxqJAz1JRQ8yyQ==}
 
   bcp-47-normalize@2.4.0:
     resolution: {integrity: sha512-UCY2T1p48jmJpqn1wjypC+ywcvpv5AvCwQyQjM7j2Y8CQVu7tLFQZa6pTxvkz/u6IswjUdptG0ZoOMCPO5wjMQ==}
@@ -4310,6 +4313,8 @@ snapshots:
   baseline-browser-mapping@2.11.41: {}
 
   bcp-47-match@2.0.3: {}
+
+  bcp-47-match@3.0.0: {}
 
   bcp-47-normalize@2.4.0:
     dependencies:
